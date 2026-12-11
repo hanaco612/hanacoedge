@@ -272,3 +272,9 @@ a.news-item:hover { color: var(--navy); }
   .fade { opacity: 0; transform: translateY(16px); transition: opacity 1.2s ease, transform 1.2s ease; }
   .fade.is-in { opacity: 1; transform: none; }
 }
+
+/* Salon hero (TOPと同じ世界観) */
+.salon-hero h1 { margin-top: 20px; font-size: clamp(80px, 12vw, 180px); line-height: 0.95; }
+.salon-hero .label { position: relative; }
+.salon-catch { position: relative; margin-top: 40px; font-size: clamp(20px, 2.4vw, 32px); letter-spacing: 0.16em; }
+.salon-hero .name { font-size: 15px; letter-spacing: 0.3em; }
