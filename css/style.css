@@ -283,3 +283,4 @@ a.news-item:hover { color: var(--navy); }
 .btn-lg { min-height: 64px; padding: 0 52px; font-size: 16px; }
 .btn.light { background: var(--white); color: var(--ink); }
 .btn.light:hover { background: #e6e6ea; color: var(--ink); }
+.about-ja { margin-top: 28px; font-size: 14px; letter-spacing: 0.16em; color: var(--gray-4); }
