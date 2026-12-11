@@ -259,7 +259,7 @@ a.news-item:hover { color: var(--navy); }
 .article .head { display: flex; flex-direction: column; gap: 28px; }
 .article h1 { font-weight: 400; font-size: clamp(24px, 2.6vw, 36px); line-height: 1.6; letter-spacing: 0.08em; }
 .article .with { font-size: 14px; letter-spacing: 0.1em; color: var(--gray-5); }
-.article .main-visual { width: 100%; max-width: 960px; aspect-ratio: 16 / 9; object-fit: cover; margin: 64px 0; background: #ececef; }
+.article .main-visual { width: 100%; height: auto; max-width: 960px; aspect-ratio: 16 / 9; object-fit: cover; margin: 64px 0; background: #ececef; }
 .article .content { font-size: 16px; line-height: 2.4; letter-spacing: 0.08em; }
 .article .content > * + * { margin-top: 36px; }
 .article .content h2 { font-weight: 500; font-size: 20px; letter-spacing: 0.12em; border-top: 1px solid var(--gray-2); padding-top: 32px; margin-top: 60px; }
@@ -284,3 +284,4 @@ a.news-item:hover { color: var(--navy); }
 .btn.light { background: var(--white); color: var(--ink); }
 .btn.light:hover { background: #e6e6ea; color: var(--ink); }
 .about-ja { margin-top: 28px; font-size: 14px; letter-spacing: 0.16em; color: var(--gray-4); }
+.post-item[hidden] { display: none; }
