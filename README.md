@@ -1,4 +1,4 @@
-# hanacoedge.com — 知念華子 公式サイト
+# hanakochinen.com — 知念華子 公式サイト
 
 HTML・CSS・JavaScriptだけで作った静的サイトです。Cloudflare Pages で公開します。
 
