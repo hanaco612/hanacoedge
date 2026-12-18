@@ -46,7 +46,11 @@
         apply(f.dataset.filter);
       });
     });
-    apply('all');
+    var start = (new URLSearchParams(location.search).get('cat')) || 'all';
+    var startBtn = document.querySelector('.filter[data-filter="' + start + '"]');
+    if (!startBtn) { start = 'all'; startBtn = document.querySelector('.filter[data-filter="all"]'); }
+    filters.forEach(function (x) { x.setAttribute('aria-pressed', x === startBtn ? 'true' : 'false'); });
+    apply(start);
   }
 
   // スクロールでふわっと表示
